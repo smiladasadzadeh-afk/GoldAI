@@ -1,0 +1,15 @@
+#ifndef GOLD_DECISION_MQH
+#define GOLD_DECISION_MQH
+
+
+enum TradeDecision
+{
+
+DECISION_WAIT,
+DECISION_BUY,
+DECISION_SELL
+
+};
+
+
+#endif
