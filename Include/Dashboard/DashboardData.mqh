@@ -1,7 +1,7 @@
 #ifndef GOLD_DASHBOARD_DATA_MQH
 #define GOLD_DASHBOARD_DATA_MQH
 
-#include "DashboardAuto.mqh"
+
 #include "DashboardAI.mqh"
 #include "DashboardAccount.mqh"
 #include "DashboardExecution.mqh"
@@ -47,7 +47,6 @@ bool m_ready;
 
 public:
 
-CDashboardAuto Auto;
 
 CDashboardAI AI;
 

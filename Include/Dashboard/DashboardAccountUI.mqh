@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_ACCOUNT_UI_MQH
+#ifndef GOLD_DASHBOARD_ACCOUNT_UI_MQH
 #define GOLD_DASHBOARD_ACCOUNT_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -15,8 +15,8 @@ public:
 void Create()
 {
 
-int x = COL1;
-int y = ROW1;
+int x = COL4;
+int y = ROW2;
 
 CreateTitle(
 "ACC_TITLE",

@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_BROKER_UI_MQH
+#ifndef GOLD_DASHBOARD_BROKER_UI_MQH
 #define GOLD_DASHBOARD_BROKER_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -16,8 +16,8 @@ public:
 
 void Create()
 {
-int x = COL2;
-int y = ROW1;
+int x = COL3;
+int y = ROW2;
 
 CreateTitle("BROKER_TITLE",x,y,"BROKER");
 

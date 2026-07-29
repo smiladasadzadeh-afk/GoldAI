@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_STATISTICS_UI_MQH
+#ifndef GOLD_DASHBOARD_STATISTICS_UI_MQH
 #define GOLD_DASHBOARD_STATISTICS_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -13,7 +13,7 @@ public:
 
 void Create()
 {
-   int x=COL2;
+   int x=COL3;
    int y=ROW3;
 
    CreateTitle("STAT_TITLE",x,y,"STATISTICS");

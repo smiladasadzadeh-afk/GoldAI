@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_EXECUTION_UI_MQH
+#ifndef GOLD_DASHBOARD_EXECUTION_UI_MQH
 #define GOLD_DASHBOARD_EXECUTION_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -13,8 +13,8 @@ public:
 
 void Create()
 {
-int x = COL3;
-int y = ROW1;
+int x = COL2;
+int y = ROW2;
 
 CreateTitle("EXEC_TITLE",x,y,"EXECUTION");
 

@@ -13,20 +13,43 @@ public:
 
 void Create()
 {
-   int x = COL4;
+   int x = COL1;
    int y = ROW1;
 
+
+
    CreateTitle("AI_TITLE",x,y,"AI ENGINE");
+   
+   
+   
+   y+=26;
+
+CreateLabel("AI_TIME_L",x,y,"Server Time");
+CreateValue("AI_TIME_V",x+105,y,"--:--:--");
+
+y+=18;
+
+CreateLabel("AI_STATE_L",x,y,"State");
+CreateValue("AI_STATE_V",x+105,y,"SCANNING");
+
+
+
 
    y+=22;
+   
+CreateLabel("AI_L1",x,y,"Signal");
+CreateValue("AI_V1",x+105,y,"---");
 
-   CreateLabel("AI_L1",x,y,"Signal");
-   CreateValue("AI_V1",x+105,y,"---");
+y+=18;
 
-   y+=18;
+CreateLabel("AI_L3",x,y,"Score");
+CreateValue("AI_V3",x+105,y,"0");
 
-   CreateLabel("AI_L2",x,y,"State");
-   CreateValue("AI_V2",x+105,y,"---");
+y+=18;
+
+CreateLabel("AI_L4",x,y,"Confidence");
+CreateValue("AI_V4",x+105,y,"0%");
+
 
    y+=18;
 
@@ -59,8 +82,24 @@ void Create()
    CreateValue("AI_V8",x+105,y,"---");
 }
 
+
 void Update()
 {
+
+ObjectSetString(
+0,
+"AI_TIME_V",
+OBJPROP_TEXT,
+TimeToString(TimeCurrent(),TIME_SECONDS)
+);
+
+ObjectSetString(
+0,
+"AI_STATE_V",
+OBJPROP_TEXT,
+DashboardData.AI.State()
+);
+
    UpdateValue(
       "AI_V1",
       DashboardData.AI.Signal()

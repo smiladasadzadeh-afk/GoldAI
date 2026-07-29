@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_MAIN_MQH
+#ifndef GOLD_DASHBOARD_MAIN_MQH
 #define GOLD_DASHBOARD_MAIN_MQH
 
 #include "DashboardPanel.mqh"
@@ -152,17 +152,6 @@ AI.Update();
 
 ConfidenceUI.Update();
 
-//Panel.SetSignal(decision);
-//
-//if(decision=="BUY")
-//   Panel.SetState("BUY READY",clrLime);
-//else
-//if(decision=="SELL")
-//   Panel.SetState("SELL READY",clrTomato);
-//else
-//   Panel.SetState("SCANNING...",clrDeepSkyBlue);
-//
-//Panel.SetClock();
 
 AccountUI.Update();
 

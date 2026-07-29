@@ -8,6 +8,15 @@ private:
 
 int m_positions;
 
+int m_buyPositions;
+int m_sellPositions;
+
+double m_dailyLoss;
+
+double m_winRate;
+double m_profitFactor;
+
+
 double m_lot;
 
 double m_sl;
@@ -31,6 +40,15 @@ CDashboardTrade()
 
 void Reset()
 {
+
+m_buyPositions=0;
+m_sellPositions=0;
+
+m_dailyLoss=0;
+
+m_winRate=0;
+m_profitFactor=0;
+
    m_positions=0;
 
    m_lot=0;
@@ -49,6 +67,14 @@ void Reset()
 }
 
 void SetPositions(int v){m_positions=v;}
+void SetBuyPositions(int v){m_buyPositions=v;}
+void SetSellPositions(int v){m_sellPositions=v;}
+
+void SetDailyLoss(double v){m_dailyLoss=v;}
+
+void SetWinRate(double v){m_winRate=v;}
+void SetProfitFactor(double v){m_profitFactor=v;}
+
 void SetLot(double v){m_lot=v;}
 void SetSL(double v){m_sl=v;}
 void SetTP(double v){m_tp=v;}
@@ -58,6 +84,14 @@ void SetDrawdown(double v){m_drawdown=v;}
 void SetSignal(string v){m_signal=v;}
 
 int Positions(){return m_positions;}
+int BuyPositions(){return m_buyPositions;}
+int SellPositions(){return m_sellPositions;}
+
+double DailyLoss(){return m_dailyLoss;}
+
+double WinRate(){return m_winRate;}
+double ProfitFactor(){return m_profitFactor;}
+
 double Lot(){return m_lot;}
 double SL(){return m_sl;}
 double TP(){return m_tp;}

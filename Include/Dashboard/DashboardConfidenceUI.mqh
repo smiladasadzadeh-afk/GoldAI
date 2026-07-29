@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_CONFIDENCE_UI_MQH
+#ifndef GOLD_DASHBOARD_CONFIDENCE_UI_MQH
 #define GOLD_DASHBOARD_CONFIDENCE_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -14,50 +14,56 @@ public:
 
 void Create()
 {
-   int x = COL1;
-   int y = ROW2;
+int x = COL2;
+int y = ROW1;
 
-   CreateTitle("CONF_TITLE",x,y,"CONFIDENCE");
+CreateTitle("CONF_TITLE",x,y,"AI CONFIDENCE");
 
-   y+=22;
+y+=26;
 
-   CreateLabel("CONF_L1",x,y,"Confidence");
-   CreateValue("CONF_V1",x+110,y,"0%");
+CreateLabel("CONF_L1",x,y,"Confidence");
+CreateValue("CONF_V1",x+105,y,"0%");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L2",x,y,"Level");
-   CreateValue("CONF_V2",x+110,y,"NONE");
+CreateLabel("CONF_L2",x,y,"Score");
+CreateValue("CONF_V2",x+105,y,"0");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L3",x,y,"Score");
-   CreateValue("CONF_V3",x+110,y,"0");
+CreateLabel("CONF_L3",x,y,"Buy Prob.");
+CreateValue("CONF_V3",x+105,y,"0%");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L4",x,y,"Signal");
-   CreateValue("CONF_V4",x+110,y,"0");
+CreateLabel("CONF_L4",x,y,"Sell Prob.");
+CreateValue("CONF_V4",x+105,y,"0%");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L5",x,y,"Entry");
-   CreateValue("CONF_V5",x+110,y,"0");
+CreateLabel("CONF_L5",x,y,"Strength");
+CreateValue("CONF_V5",x+105,y,"---");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L6",x,y,"Market");
-   CreateValue("CONF_V6",x+110,y,"0");
+CreateLabel("CONF_L6",x,y,"Quality");
+CreateValue("CONF_V6",x+105,y,"---");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L7",x,y,"Trade");
-   CreateValue("CONF_V7",x+110,y,"0");
+CreateLabel("CONF_L7",x,y,"Ready");
+CreateValue("CONF_V7",x+105,y,"NO");
 
-   y+=18;
+y+=18;
 
-   CreateLabel("CONF_L8",x,y,"Allowed");
-   CreateValue("CONF_V8",x+110,y,"NO");
+CreateLabel("CONF_L8",x,y,"Pattern");
+CreateValue("CONF_V8",x+105,y,"0");
+
+y+=18;
+
+CreateLabel("CONF_L9",x,y,"Fake Break");
+CreateValue("CONF_V9",x+105,y,"0");
+
 }
 
 void Update()

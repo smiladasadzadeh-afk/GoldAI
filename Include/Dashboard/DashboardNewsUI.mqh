@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_NEWS_UI_MQH
+#ifndef GOLD_DASHBOARD_NEWS_UI_MQH
 #define GOLD_DASHBOARD_NEWS_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -15,7 +15,7 @@ public:
 
    void Create()
    {
-      int x = COL4;
+      int x = COL2;
       int y = ROW3;
 
       CreateTitle("NEWS_TITLE",x,y,"NEWS");

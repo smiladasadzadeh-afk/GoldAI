@@ -1,4 +1,4 @@
-﻿#ifndef GOLD_DASHBOARD_VPS_UI_MQH
+#ifndef GOLD_DASHBOARD_VPS_UI_MQH
 #define GOLD_DASHBOARD_VPS_UI_MQH
 
 #include "DashboardLayout.mqh"
@@ -14,8 +14,8 @@ public:
 
 void Create()
 {
-int x = COL2;
-int y = ROW2;
+int x = COL4;
+int y = ROW3;
 
 CreateTitle("VPS_TITLE",x,y,"VPS");
 

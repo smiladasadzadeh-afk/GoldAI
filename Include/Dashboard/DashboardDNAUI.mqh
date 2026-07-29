@@ -16,7 +16,7 @@ void Create()
 {
 
    int x = COL3;
-   int y = ROW3;
+   int y = ROW1;
 
    CreateTitle("DNA_TITLE",x,y,"DNA");
 
